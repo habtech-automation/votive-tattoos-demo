@@ -1,4 +1,3 @@
-# Votive Tattoos, Long Beach demo website
+# Adenike's Affair Demo Website
 
-Demo one page website built by Habtech for Votive Tattoos, Long Beach.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built by Habtech. Not the live website.
