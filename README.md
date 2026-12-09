@@ -1,3 +1,3 @@
-# Ama's Food & Bites Demo Website
+# Bikers Lounge and Bar Demo Website
 
-One page demo preview built for Ama's Food & Bites (Gaduwa, Abuja) by Habtech. Not the live website.
+One page demo preview built for Bikers Lounge and Bar (Ilorin) by Habtech. Not the live website.
