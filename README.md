@@ -1,3 +1,3 @@
-# Iya Oyo Amala Demo Website
+# Bikers Lounge and Bar Demo Website
 
-One page demo preview built for Iya Oyo Amala (Wuye, Abuja) by Habtech. Not the live website.
+One page demo preview built for Bikers Lounge and Bar (Ilorin) by Habtech. Not the live website.
